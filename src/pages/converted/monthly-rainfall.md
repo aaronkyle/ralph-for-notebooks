@@ -212,7 +212,7 @@ monthDataset = {
 ```
 
 ```js
-worldGrid = parse(await FileAttachment("file_02.asc").text())
+const worldGrid = parse(await FileAttachment("file_02.asc").text());
 ```
 
 ## Imports

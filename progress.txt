@@ -187,3 +187,10 @@ Iteration 2 (start): 2026-02-26T22:14:52-05:00
 Iteration 7 (2026-02-27):
 - Converted geoJSON named block cell to a const IIFE in monthly-rainfall page.
 - Next: convert another named block/expression cell (currentMonth, monthDataset, worldGrid).
+Iteration 2 (end): 2026-02-26T22:15:48-05:00
+
+Iteration 3 (start): 2026-02-26T22:15:48-05:00
+
+Iteration 8 (2026-02-27):
+- Converted worldGrid named expression cell to const declaration in monthly-rainfall page.
+- Next: convert another named block/expression cell (currentMonth or monthDataset) or address bare output width.

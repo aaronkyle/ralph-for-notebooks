@@ -77,11 +77,11 @@ const colorScale = d3
 ```
 
 ```js
-projection = {
+const projection = (() => {
   return d3
     .geoEquirectangular(geoJSON)
     .fitExtent([[0, 0], [width, height]], geoJSON);
-}
+})();
 ```
 
 ## Magic values and global vars

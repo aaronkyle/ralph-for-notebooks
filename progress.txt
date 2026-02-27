@@ -134,3 +134,10 @@ Iteration 4 (start): 2026-02-26T22:07:53-05:00
 Iteration 5 (2026-02-27):
 - Converted chart named block cell to const IIFE and explicitly displayed it.
 - Next: convert another named block cell (projection or currentMonth) to IIFE/const.
+Iteration 4 (end): 2026-02-26T22:08:45-05:00
+
+Iteration 5 (start): 2026-02-26T22:08:45-05:00
+
+Iteration 6 (2026-02-27):
+- Converted projection named block cell to a const IIFE in monthly-rainfall page.
+- Next: convert another named block cell (currentMonth, geoJSON, monthDataset) to IIFE/const.

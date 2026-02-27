@@ -180,7 +180,7 @@ geoJSON = {
 We had some issues getting all the data for this map. We use the [Global Monthly Precipation](ftp://chg-ftpout.geog.ucsb.edu/pub/org/chg/products/CHIRPS-2.0/global_monthly/tifs/) files, there are quite a few of these.
 
 ```js
-files = [
+const files = [
   FileAttachment("file_01.asc"),
   FileAttachment("file_02.asc"),
   FileAttachment("file_03.asc"),

@@ -141,3 +141,42 @@ Iteration 5 (start): 2026-02-26T22:08:45-05:00
 Iteration 6 (2026-02-27):
 - Converted projection named block cell to a const IIFE in monthly-rainfall page.
 - Next: convert another named block cell (currentMonth, geoJSON, monthDataset) to IIFE/const.
+Iteration 5 (end): 2026-02-26T22:09:24-05:00
+
+Iteration 6 (start): 2026-02-26T22:09:24-05:00
+Iteration 6 (end): 2026-02-26T22:09:54-05:00
+
+Iteration 7 (start): 2026-02-26T22:09:54-05:00
+Iteration 7 (end): 2026-02-26T22:09:54-05:00
+
+Iteration 8 (start): 2026-02-26T22:09:54-05:00
+Iteration 8 (end): 2026-02-26T22:09:54-05:00
+
+Iteration 9 (start): 2026-02-26T22:09:54-05:00
+Iteration 9 (end): 2026-02-26T22:09:55-05:00
+
+Iteration 10 (start): 2026-02-26T22:09:55-05:00
+Iteration 10 (end): 2026-02-26T22:09:55-05:00
+
+Iteration 11 (start): 2026-02-26T22:09:55-05:00
+Iteration 11 (end): 2026-02-26T22:09:55-05:00
+
+Iteration 12 (start): 2026-02-26T22:09:55-05:00
+Iteration 12 (end): 2026-02-26T22:09:56-05:00
+
+Iteration 13 (start): 2026-02-26T22:09:56-05:00
+Iteration 13 (end): 2026-02-26T22:09:56-05:00
+
+Iteration 14 (start): 2026-02-26T22:09:56-05:00
+Iteration 14 (end): 2026-02-26T22:09:56-05:00
+
+Iteration 15 (start): 2026-02-26T22:09:56-05:00
+
+Iteration 0b:
+- Target page set to: /home/aaron/framework/ralph-framework-convert/raph notebook/src/pages/converted/monthly-rainfall.md
+
+Iteration 1 (start): 2026-02-26T22:14:00-05:00
+
+Iteration 6 (2026-02-26):
+- Converted the files named expression cell to a const declaration in monthly-rainfall page.
+- Next: convert another named block/expression cell (currentMonth, geoJSON, monthDataset, worldGrid).

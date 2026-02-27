@@ -197,7 +197,7 @@ const files = [
 ```
 
 ```js
-monthDataset = {
+const monthDataset = await (async () => {
   let month = 1;
   const datasets = [];
   for (const file of files) {
@@ -208,7 +208,7 @@ monthDataset = {
     month += 1;
   }
   return datasets;
-}
+})();
 ```
 
 ```js

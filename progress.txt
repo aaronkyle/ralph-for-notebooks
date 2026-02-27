@@ -1,0 +1,32 @@
+Ralph progress log
+
+Iteration 0:
+- Converted notebook into Framework Markdown.
+- Next: start checklist A/B (const declarations + display semantics).
+
+Iteration 0b:
+- Target page set to: /home/aaron/framework/ralph-framework-convert/raph notebook/src/pages/converted/monthly-rainfall.md
+
+Iteration 0b:
+- Target page set to: /home/aaron/framework/ralph-framework-convert/raph notebook/src/pages/converted/monthly-rainfall.md
+
+Iteration 1 (start): 2026-02-26T21:33:46-05:00
+
+Iteration 0b:
+- Target page set to: /home/aaron/framework/ralph-framework-convert/raph notebook/src/pages/converted/monthly-rainfall.md
+
+Iteration 1 (start): 2026-02-26T21:46:32-05:00
+
+Iteration 0b:
+- Target page set to: /home/aaron/framework/ralph-framework-convert/raph notebook/src/pages/converted/monthly-rainfall.md
+
+Iteration 1 (start): 2026-02-26T21:47:38-05:00
+
+Iteration 0b:
+- Target page set to: /home/aaron/framework/ralph-framework-convert/raph notebook/src/pages/converted/monthly-rainfall.md
+
+Iteration 1 (start): 2026-02-26T21:48:08-05:00
+
+Iteration 1: 2026-02-26T21:50:15-05:00
+- Converted md-tagged JS blocks into native Markdown headings/paragraphs (fixed data link formatting).
+- Next: start checklist A by converting named expression cells to explicit const declarations.

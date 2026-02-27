@@ -113,3 +113,10 @@ Iteration 1 (start): 2026-02-26T22:05:23-05:00
 Iteration 2 (2026-02-27):
 - Converted `parse` named expression cell to `const parse = ...` in monthly-rainfall page.
 - Next: continue converting remaining named expression cells (e.g., `colorScale`, `projection`, magic values).
+Iteration 1 (end): 2026-02-26T22:06:07-05:00
+
+Iteration 2 (start): 2026-02-26T22:06:07-05:00
+
+Iteration 3 (2026-02-27):
+- Converted magic value named expression cells to const declarations (startMonth, endMonth, monthNames, height, precipationDomain).
+- Next: convert remaining named expression/block cells like colorScale, projection, and chart.

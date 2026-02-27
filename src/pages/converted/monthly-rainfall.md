@@ -88,28 +88,28 @@ projection = {
 ## Magic values and global vars
 
 ```js
-startMonth = 0
+const startMonth = 0;
 ```
 
 ```js
-endMonth = 11
+const endMonth = 11;
 ```
 
 ```js
-monthNames = [
-  'Januar',
-  'Februar',
-  'Mars',
-  'April',
-  'Mai',
-  'Juni',
-  'Juli',
-  'August',
-  'September',
-  'Oktober',
-  'November',
-  'Desember'
-]
+const monthNames = [
+  "Januar",
+  "Februar",
+  "Mars",
+  "April",
+  "Mai",
+  "Juni",
+  "Juli",
+  "August",
+  "September",
+  "Oktober",
+  "November",
+  "Desember"
+];
 ```
 
 ```js
@@ -133,11 +133,11 @@ width
 ```
 
 ```js
-height = width / 2.6
+const height = width / 2.6;
 ```
 
 ```js
-precipationDomain = [100, 400, 600, 900, 1100, 1500, 2000]
+const precipationDomain = [100, 400, 600, 900, 1100, 1500, 2000];
 ```
 
 ## Transformations

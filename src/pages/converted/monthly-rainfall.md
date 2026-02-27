@@ -69,12 +69,10 @@ const parse = (asc) => {
 ```
 
 ```js
-colorScale = {
-  return d3
-    .scaleThreshold()
-    .domain(precipationDomain)
-    .range(d3.schemeBlues[precipationDomain.length]);
-}
+const colorScale = d3
+  .scaleThreshold()
+  .domain(precipationDomain)
+  .range(d3.schemeBlues[precipationDomain.length]);
 ```
 
 ```js

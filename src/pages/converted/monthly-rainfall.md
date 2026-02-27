@@ -145,7 +145,7 @@ const precipationDomain = [100, 400, 600, 900, 1100, 1500, 2000];
 // create a geojson object from the parsed ASCII file
 // only including thise with a density higher than 0 (excluding nodata columns)
 // we could of course use the nodata to color dots blue
-geoJSON = {
+const geoJSON = (() => {
   const dataset = monthDataset[currentMonth];
   const numRows = dataset.data.header.nrows;
   const numCols = dataset.data.header.ncols;
@@ -172,7 +172,7 @@ geoJSON = {
     }
   }
   return { type: "FeatureCollection", features };
-}
+})();
 ```
 
 ## Data

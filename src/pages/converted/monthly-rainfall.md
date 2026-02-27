@@ -53,7 +53,7 @@ chart = {
 
 ```js
 // data is gridded ASCII, so a kinky parse is needed
-parse = asc => {
+const parse = (asc) => {
   const lines = asc.split("\n");
   return {
     header: lines
@@ -65,7 +65,7 @@ parse = asc => {
       .map(l => l.split(/\s+/))
       .map(row => row.map(d => +d))
   };
-}
+};
 ```
 
 ```js
@@ -219,5 +219,5 @@ worldGrid = parse(await FileAttachment("file_02.asc").text())
 ## Imports
 
 ```js
-d3 = require("d3-dsv", "d3-array", "d3-fetch", "d3-scale", "d3-scale-chromatic", "d3-geo", "d3-selection", "d3-zoom", "d3-geo-voronoi@1.6.0")
+import * as d3 from "d3";
 ```

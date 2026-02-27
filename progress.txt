@@ -30,3 +30,86 @@ Iteration 1 (start): 2026-02-26T21:48:08-05:00
 Iteration 1: 2026-02-26T21:50:15-05:00
 - Converted md-tagged JS blocks into native Markdown headings/paragraphs (fixed data link formatting).
 - Next: start checklist A by converting named expression cells to explicit const declarations.
+Iteration 1 (end): 2026-02-26T21:50:58-05:00
+
+Iteration 2 (start): 2026-02-26T21:50:58-05:00
+Iteration 2 (end): 2026-02-26T21:51:03-05:00
+
+Iteration 3 (start): 2026-02-26T21:51:03-05:00
+Iteration 3 (end): 2026-02-26T21:51:04-05:00
+
+Iteration 4 (start): 2026-02-26T21:51:04-05:00
+Iteration 4 (end): 2026-02-26T21:51:06-05:00
+
+Iteration 5 (start): 2026-02-26T21:51:06-05:00
+Iteration 5 (end): 2026-02-26T21:51:06-05:00
+
+Iteration 6 (start): 2026-02-26T21:51:06-05:00
+Iteration 6 (end): 2026-02-26T21:51:07-05:00
+
+Iteration 7 (start): 2026-02-26T21:51:07-05:00
+Iteration 7 (end): 2026-02-26T21:51:07-05:00
+
+Iteration 8 (start): 2026-02-26T21:51:07-05:00
+Iteration 8 (end): 2026-02-26T21:51:07-05:00
+
+Iteration 9 (start): 2026-02-26T21:51:07-05:00
+Iteration 9 (end): 2026-02-26T21:51:07-05:00
+
+Iteration 10 (start): 2026-02-26T21:51:07-05:00
+Iteration 10 (end): 2026-02-26T21:51:08-05:00
+
+Iteration 11 (start): 2026-02-26T21:51:08-05:00
+Iteration 11 (end): 2026-02-26T21:51:08-05:00
+
+Iteration 12 (start): 2026-02-26T21:51:08-05:00
+Iteration 12 (end): 2026-02-26T21:51:08-05:00
+
+Iteration 13 (start): 2026-02-26T21:51:08-05:00
+Iteration 13 (end): 2026-02-26T21:51:08-05:00
+
+Iteration 14 (start): 2026-02-26T21:51:08-05:00
+Iteration 14 (end): 2026-02-26T21:51:09-05:00
+
+Iteration 15 (start): 2026-02-26T21:51:09-05:00
+Iteration 15 (end): 2026-02-26T21:51:09-05:00
+
+Iteration 16 (start): 2026-02-26T21:51:09-05:00
+Iteration 16 (end): 2026-02-26T21:51:09-05:00
+
+Iteration 17 (start): 2026-02-26T21:51:09-05:00
+Iteration 17 (end): 2026-02-26T21:51:09-05:00
+
+Iteration 18 (start): 2026-02-26T21:51:09-05:00
+Iteration 18 (end): 2026-02-26T21:51:10-05:00
+
+Iteration 19 (start): 2026-02-26T21:51:10-05:00
+Iteration 19 (end): 2026-02-26T21:51:10-05:00
+
+Iteration 20 (start): 2026-02-26T21:51:10-05:00
+
+Iteration 0b:
+- Target page set to: /home/aaron/framework/ralph-framework-convert/raph notebook/src/pages/converted/monthly-rainfall.md
+
+Iteration 1 (start): 2026-02-26T21:58:19-05:00
+Iteration 1 (end): 2026-02-26T21:59:36-05:00
+
+Iteration 2 (start): 2026-02-26T21:59:36-05:00
+Iteration 2 (end): 2026-02-26T22:02:09-05:00
+
+Iteration 3 (start): 2026-02-26T22:02:09-05:00
+Iteration 3 (end): 2026-02-26T22:02:12-05:00
+
+Iteration 4 (start): 2026-02-26T22:02:12-05:00
+Iteration 4 (end): 2026-02-26T22:02:12-05:00
+
+Iteration 5 (start): 2026-02-26T22:02:12-05:00
+
+Iteration 0b:
+- Target page set to: /home/aaron/framework/ralph-framework-convert/raph notebook/src/pages/converted/monthly-rainfall.md
+
+Iteration 1 (start): 2026-02-26T22:05:23-05:00
+
+Iteration 2 (2026-02-27):
+- Converted `parse` named expression cell to `const parse = ...` in monthly-rainfall page.
+- Next: continue converting remaining named expression cells (e.g., `colorScale`, `projection`, magic values).

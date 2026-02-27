@@ -4,7 +4,7 @@ Using Data files from *ftp://chg-ftpout.geog.ucsb.edu/pub/org/chg/products/CHIRP
 The world is a bit cut off due to some strange formatting of the source files, but this is only a prototype to test the concept after all.
 
 ```js
-chart = {
+const chart = (() => {
   const context = DOM.context2d(width, height);
   const path = d3.geoPath(projection, context).pointRadius(width * 0.002);
 
@@ -46,7 +46,8 @@ chart = {
     console.log(x, y);
   };
   return d3.select(context.canvas).node();
-}
+})();
+display(chart);
 ```
 
 ## Methods

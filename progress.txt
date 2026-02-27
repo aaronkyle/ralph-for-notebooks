@@ -127,3 +127,10 @@ Iteration 3 (start): 2026-02-26T22:07:14-05:00
 Iteration 4 (2026-02-27):
 - Converted colorScale named block cell to const expression in monthly-rainfall page.
 - Next: convert remaining named block cells (projection, chart, currentMonth, geoJSON, monthDataset) or named expressions.
+Iteration 3 (end): 2026-02-26T22:07:53-05:00
+
+Iteration 4 (start): 2026-02-26T22:07:53-05:00
+
+Iteration 5 (2026-02-27):
+- Converted chart named block cell to const IIFE and explicitly displayed it.
+- Next: convert another named block cell (projection or currentMonth) to IIFE/const.
